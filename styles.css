@@ -1,0 +1,348 @@
+@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Nunito:wght@400;600;700&display=swap');
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Nunito', sans-serif;
+    color: #2e2a26;
+    background: #fbf3e4;
+    line-height: 1.6;
+}
+
+h1, h2, h3, .logo {
+    font-family: 'Fredoka', sans-serif;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* nav */
+header {
+    background: #14564f;
+    color: #fff;
+    padding: 14px 0;
+}
+
+nav.container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 22px;
+}
+
+nav a {
+    color: #fff;
+    text-decoration: none;
+    margin-left: 18px;
+}
+
+nav a:hover {
+    color: #efb036;
+}
+
+/* hero */
+.hero {
+    background: #e0633f;
+    color: #fff;
+    text-align: center;
+    padding: 70px 20px;
+}
+
+.hero h1 {
+    font-size: 44px;
+    margin-bottom: 10px;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+.searchbar {
+    margin-bottom: 20px;
+}
+
+.searchbar input {
+    padding: 12px;
+    width: 320px;
+    max-width: 80%;
+    border: none;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+.btn {
+    display: inline-block;
+    background: #efb036;
+    color: #2e2a26;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 6px;
+    font-family: 'Fredoka', sans-serif;
+    font-size: 16px;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background: #e0a020;
+}
+
+/* intro */
+.intro {
+    text-align: center;
+    max-width: 700px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.intro h2 {
+    margin-bottom: 10px;
+    color: #14564f;
+}
+
+/* cards */
+.section-title {
+    text-align: center;
+    margin: 40px 0 20px;
+    color: #14564f;
+}
+
+.cards {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.card {
+    background: #fff;
+    border: 2px solid #f0e3cc;
+    border-radius: 10px;
+    width: 220px;
+    text-align: center;
+    overflow: hidden;
+}
+
+.card-img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    display: block;
+}
+
+.card-body {
+    padding: 16px;
+}
+
+.card h3 {
+    margin-bottom: 8px;
+    color: #e0633f;
+}
+
+.card p {
+    font-size: 14px;
+    margin-bottom: 12px;
+}
+
+.card a {
+    color: #14564f;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+/* good to know */
+.facts {
+    background: #14564f;
+    color: #fff;
+    margin-top: 50px;
+    padding: 30px 20px;
+}
+
+.facts h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.facts-list {
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap;
+    justify-content: center;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.fact {
+    flex: 1;
+    min-width: 200px;
+    text-align: center;
+}
+
+.fact strong {
+    display: block;
+    color: #efb036;
+    margin-bottom: 4px;
+}
+
+/* footer */
+footer {
+    background: #2e2a26;
+    color: #fff;
+    text-align: center;
+    padding: 20px;
+}
+
+@media (max-width: 600px) {
+    nav.container {
+        flex-direction: column;
+        gap: 8px;
+    }
+    .hero h1 {
+        font-size: 34px;
+    }
+}
+
+/* inner page header */
+.page-header {
+    background: #e0633f;
+    color: #fff;
+    text-align: center;
+    padding: 45px 20px;
+}
+
+.page-header h1 {
+    font-size: 34px;
+    margin-bottom: 6px;
+}
+
+/* filter chips */
+.filters {
+    text-align: center;
+    margin: 25px 0;
+}
+
+.chip {
+    display: inline-block;
+    background: #fff;
+    border: 2px solid #14564f;
+    color: #14564f;
+    padding: 6px 16px;
+    margin: 4px;
+    border-radius: 20px;
+    font-size: 14px;
+    text-decoration: none;
+}
+
+.chip:hover {
+    background: #14564f;
+    color: #fff;
+}
+
+/* detail page */
+.detail {
+    max-width: 760px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+.detail-img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.detail h1 {
+    color: #e0633f;
+    margin: 20px 0 10px;
+}
+
+.detail p {
+    margin-bottom: 16px;
+}
+
+.detail-info {
+    background: #fff;
+    border: 2px solid #f0e3cc;
+    border-radius: 10px;
+    padding: 16px;
+    margin-bottom: 20px;
+}
+
+.detail-info span {
+    display: inline-block;
+    margin-right: 20px;
+    font-weight: 600;
+}
+
+/* booking form */
+.form {
+    max-width: 520px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+.form label {
+    display: block;
+    margin: 14px 0 4px;
+    font-weight: 600;
+}
+
+.form input,
+.form select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+    font-family: inherit;
+}
+
+.form .btn {
+    margin-top: 20px;
+}
+
+/* confirmation */
+.confirm {
+    text-align: center;
+    max-width: 500px;
+    margin: 60px auto;
+    padding: 0 20px;
+}
+
+.check {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    background: #14564f;
+    margin: 0 auto 20px;
+    position: relative;
+}
+
+.check::after {
+    content: "";
+    position: absolute;
+    left: 26px;
+    top: 14px;
+    width: 14px;
+    height: 28px;
+    border: solid #fff;
+    border-width: 0 5px 5px 0;
+    transform: rotate(45deg);
+}
+
+.confirm h1 {
+    color: #14564f;
+    margin-bottom: 12px;
+}

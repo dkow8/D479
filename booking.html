@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Book - Visit Taniti</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+  <nav class="container">
+    <div class="logo">Visit Taniti</div>
+    <div>
+      <a href="index.html">Home</a>
+      <a href="attractions.html">Attractions</a>
+      <a href="booking.html">Book</a>
+    </div>
+  </nav>
+</header>
+
+<div class="page-header">
+  <h1>Book Your Trip</h1>
+  <p>Bring your dream Taniti experience to life.</p>
+</div>
+
+<form class="form" action="confirmation.html">
+  <label for="activity">Activity</label>
+  <select id="activity">
+    <option>Volcano Tour</option>
+    <option>Rainforest Zip-lining</option>
+    <option>Snorkeling</option>
+    <option>Chartered Fishing</option>
+  </select>
+
+  <label for="date">Date</label>
+  <input type="date" id="date">
+
+  <label for="guests">Guests</label>
+  <input type="number" id="guests" min="1" value="2">
+
+  <label for="name">Full Name</label>
+  <input type="text" id="name" placeholder="Enter full name">
+
+  <label for="email">Email</label>
+  <input type="email" id="email" placeholder="info@example.com">
+
+  <button type="submit" class="btn">Confirm Booking</button>
+</form>
+
+<footer>
+  <p>&copy; 2026 Visit Taniti</p>
+</footer>
+</body>
+</html>
